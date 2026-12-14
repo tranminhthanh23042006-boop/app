@@ -1,0 +1,8 @@
+{
+  "name": "ThemeDock — Trình đổi Theme iPhone từ Google Drive",
+  "description": "Kết nối kho chủ đề Google Drive, xem trước trực tiếp trên mô phỏng iPhone và đóng gói cài đặt hồ sơ .mobileconfig cho iOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
